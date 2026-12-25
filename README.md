@@ -1,50 +1,21 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=leoouma.leoouma" />
+# Leonard Ouma
 
- 
-<div align="center"> 
-  <a href="mailto:peseafr@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/
-leonard-ouma-misk-06a1021a8
-" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leoouma.github.io" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" /> 
-  </a>
-</div>
+**Mapping consultant at [Mapnovate Limited](https://www.mapnovate.com) · Kisumu, Kenya**
 
- <hr/>
+I make maps, open geodata and GIS tools, with a focus on Kenya.
 
-<br/>
-<hr/>
+[Website](https://www.mapnovate.com) · [Portfolio](https://leoouma.github.io) · [LinkedIn](https://www.linkedin.com/in/leonard-ouma-misk-06a1021a8) · [Email](mailto:peseafr@gmail.com)
 
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/leoouma/leoouma/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
-</div>
+### Selected work
 
-<hr/>
+| Project | What it is |
+| :-- | :-- |
+| [**Cassini Tools**](https://github.com/leoouma/cassini2UTM) | QGIS plugin for finding datum shifts and converting legacy Cassini-Soldner coordinates |
+| [**Kenya Admin Boundaries**](https://github.com/leoouma/KE_Admin_Boundaries) | Boundary data for Kenya, from country level down to villages |
+| [**Wayleave App**](https://github.com/leoouma/wayleave-app2) | Web GIS for managing the wayleave of a proposed 220 kV transmission line |
+| [**Kenya Grid**](https://github.com/leoouma/kenya-grid) | Kenya's electricity transmission network by 2047 |
+| [**TED Studio**](https://github.com/leoouma/ted-studio) | Windows app for creating and editing PES 2021 team files |
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://streak-stats.demolab.com/?user=leoouma&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=leoouma&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leoouma&hide=HTML,CSS&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
+### Tools
 
-<br/><br/>
-<hr/>
-
-<h3 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+Linkedin!;">
-</h3>
-
-<br/>
-
+`QGIS` `Leaflet` `Python` `JavaScript`
